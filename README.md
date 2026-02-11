@@ -1,6 +1,6 @@
 # Решение
 
-Ход выполнения в написан в ноутбуке.
+Ход выполнения написан в ноутбуке. [Датасет](https://www.kaggle.com/datasets/taeefnajib/used-car-price-prediction-dataset/data)
 
 # Гипотезы
 
